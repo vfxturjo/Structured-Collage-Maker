@@ -1,0 +1,11 @@
+[
+  {
+    "id": "example-plugin",
+    "name": "Example Plugin",
+    "description": "An example plugin for demonstration",
+    "version": "1.0.0",
+    "url": "https://example.com/plugin.html",
+    "author": "Example Author"
+  }
+]
+
